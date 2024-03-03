@@ -45,9 +45,9 @@ Creatures, Spells, and Effects can be spawned/triggered by switches.
 A switch is defined by its SwiId value. This must be unique for all switches. All Things with this Id set in the requisite fields (usually SwiId and also DisId) will be hidden in the game until the linked switch is triggered. 
 Switches can also be chained together, with other switches set as a pre-requisite to trigger. An example of this would be a switch to trigger when the player goes to one side of the map, and then a second switch that triggers when the player goes to the other side, with the second switch requiring the first switch to be triggered before it can be triggered itself. If a visible switch is configured in this way, it will not be visible until the pre-requisite switch has been triggered first.
 
-To link switches together in this manner, the later switch in the chain needs to have its DisId field set to the Id of the first switch. In this way it's possible to have large numbers of switches relying on others first, to require the player to complete objectives in sequence. Multiple switches can all require the same initial switch to be triggered to function.
+To link switches together in this manner, the later switch in the chain needs to have its DisId field set to the Id of the previous switch. In this way it's possible to have large numbers of switches relying on others first, to require the player to complete objectives in sequence. Multiple switches can all require the same initial switch to be triggered to function.
 
-all switches are represented by a circular area on the map. This area determines where switches triggered by entering or exiting its area will fire. The Switch Size field determines the size of this circle of effect on the map. While a size can be set for e.g. Creature switches, this has no effect.
+All switches are represented by a circular area on the map. This area determines where switches triggered by entering or exiting its area will fire. The Switch Size field determines the size of this circle of effect on the map. While a size can be set for e.g. Creature switches, this has no effect.
 
 ### Switch Types
 
