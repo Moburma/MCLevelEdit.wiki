@@ -16,7 +16,8 @@ Creatures are generally setup in two ways:
 
 ### Creatures and switches
 
-Any switch type can be used to spawn an enemy, using the method outlined above. However, there are specific switch types to handle the player defeating different types of creatures. These are the switches named after an enemy type - they will trigger once all of that specific enemy type on the map has been defeated. Examples are the Dragon or Genie switches, which will trigger once all Dragons and all genies on the map have been killed, respectively. If none of those creatures existed on the map to begin with, they won't fire. See the Switches section for more detail
+Any switch type can be used to spawn an enemy, using the method outlined above. However, there are specific switch types to handle the player defeating different types of creatures. These are the switches named after an enemy type - they will trigger once all of that specific enemy type on the map has been defeated. Examples are the Dragon or Genie switches, which will trigger once all Dragons and all genies on the map have been killed, respectively. If none of those creatures existed on the map to begin with, they won't fire. See the Switches section for more detail.
+
 The Creature All switch goes further, and will trigger once ALL creatures on the map are killed, regardless of type.
 
 ### Special notes for Creatures
