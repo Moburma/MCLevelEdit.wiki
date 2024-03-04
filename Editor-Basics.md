@@ -7,6 +7,39 @@ Levels in Magic Carpet consist of approximately six different types of objects, 
 * Switches
 * Spells
 
+## Scenery
+
+Scenery is a remarkably small and specific subtype of object in Magic Carpet. They are permanent landmarks that can't be spawned by a switch. They are used simply by directly placing them on the map in the editor. They don't have any special attributes to set beyond this.
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Scenery   Thing | Notes
+-- | --
+Tree | There are two types of tree used   in the game. It's not possible to choose which is used where, they are set   pseudo-randomly (as they use a seed they will always be the same choice when   the level is loaded)
+Standing   Stone | Purely decorational, they do   have a special property that is important: when placed inside any kind of   switch, they will flash on the map, drawing attention to the area. This   includes hidden switches, and ones that can't yet be triggered as a   pre-requisite switch has not been activated
+Dolmen | The stonehenge-like healing   stones
+Bad   Stone | These are the standing stones   with the witch creature statue carved into it. They behave exactly as   Standing Stones do, i.e. flash when placed inside a switch's area
+Blue   Dome | A leftover from when the game  used 2D billboard textures for buildings. Not recommended for use in levels   due to how tiny the object is
+Blue   Dome | Duplicate of above
+
+
+
+</body>
+
+</html>
+
+
 ## Placing Creatures
 
 Creatures are generally setup in two ways:
