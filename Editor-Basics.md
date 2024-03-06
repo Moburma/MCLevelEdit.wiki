@@ -130,7 +130,7 @@ As with Creatures, Spells can be placed on the map as-is to be available from th
 As the SwiId field is used up for the above, the DisId field only is used to mark the number of the switch that will spawn this Spell (if any).
 
 
-##Effects
+## Effects
 
 Effects are a broad church. The easiest way to think of them is they comprise everything visible in the game that is not a Creature, Spell, Player or Scenery (and the landscape itself). This includes things like volcanos, meteor traps, walls, teleports and even buildings.
 
