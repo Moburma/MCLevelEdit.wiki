@@ -128,3 +128,40 @@ As with Creatures, Spells can be placed on the map as-is to be available from th
 * A SwiId of 5 sets a non mana-limited blue spell jar
 
 As the SwiId field is used up for the above, the DisId field only is used to mark the number of the switch that will spawn this Spell (if any).
+
+
+##Effects
+
+Effects are a broad church. The easiest way to think of them is they comprise everything visible in the game that is not a Creature, Spell, Player or Scenery (and the landscape itself). This includes things like volcanos, meteor traps, walls, teleports and even buildings.
+
+Individual effects sometimes work in different ways, but they generally work in the same way as Spells and Creatures, in that they can nearly all be set to spawn only when a switch has been triggered by setting their DisId and SwiId values to that of the desired switch.
+
+Note that Effects have an important role in defining a level's landscape. While a level's basic shape can only be determined by the seed used, Effects allow more landscape elements to layered on top of the unchangeable base. These include craters, canyons, mountain ridges, walls, and pathways. A good example of this is the game's final level (LEV00049.DAT). The map is in fact mostly barren and non-descript, and the above elements are used to instead create a complex landscape on top of this base.
+
+Effect | Notes
+-- | --
+Explosion | An explosion that will damage   any creatures at its location
+Big   explosion | A bigger explosion that will   damage any creatures at its location
+Splash | A splash of water
+Fire |  
+Mini   Volcano | A small volcano that will erupt   lava
+Volcano | A larger volcano that will erupt   lava
+Mini   crater | A small crater in the landscape
+Crater | A large crater in the landscape
+White   smoke | A plume of white smoke that will   quickly disperse
+Black   smoke | A plume of black smoke that will   quickly disperse
+Earthquake | The earthquake spell will   trigger here towards the player
+Meteor | A meteor trap will strike this   point, damaging any creatures or players here
+Steal   Mana | Any wizard at this location will   have their mana stolen
+Lightning | A lightning trap will strike   this point, damaging any creatures or players here
+Rain of   Fire |  
+Wall | An impassable wall. They work by   having a minimum of two points (wall effects) defined in the level and linked   via the Parent and Child values (based on their Thing number in the list) to   draw the wall to fit between the points. If only one wall is needed, both put   the next wall Thing in their parent field. For more complex walls, they chain   one end to Parent, the other in the Child field.
+Path | A footpath drawn on the   landscape surface. Works exactly the same as Walls above, with segments   defined between each Thing acting as a node in the path connecting via   Parent/Child
+Canyon | A canyon in the landscape.   Again, works exactly the same as Walls do, the canyon path is drawn between   each Thing acting as a node
+Teleport | Uses the Parent field to store   the X coordinate of its destination, and the Child field for its   destination's Y coordinate
+Mana   Ball | Loose mana. These start as a   single small ball with a value of 512 mana. To get bigger values, more small   balls are placed on the same point, and they will auto-merge into a larger   size on level start.
+Villager   Building | The Parent field value   determines building type. 1 = Tent, various other values determine other   building types
+Ridge   Node | A mountain ridge. Again, works   exactly the same as Walls do
+Crab Egg | A crab egg. Once spawned, will   release a crab enemy into the level.
+
+
