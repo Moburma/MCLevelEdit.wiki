@@ -143,7 +143,7 @@ Effect | Notes
 Explosion | An explosion that will damage   any creatures at its location
 Big   explosion | A bigger explosion that will   damage any creatures at its location
 Splash | A splash of water
-Fire |  
+Fire |  A small flame will burn for a while
 Mini   Volcano | A small volcano that will erupt   lava
 Volcano | A larger volcano that will erupt   lava
 Mini   crater | A small crater in the landscape
